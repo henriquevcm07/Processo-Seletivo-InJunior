@@ -180,9 +180,9 @@ author:
 
 
 
-function countBooksInCategory(categorias){
+function countBooksInCategory(array){
     const categoryCont = {}; // cria o objeto da resposta
-    for (const categoria of categorias){ // loop que percorre toda a array
+    for (const categoria of array){ // loop que percorre toda a array
         const categoryName = categoria.category; //categoria atual
         
         const totalLivros = categoria.books.length //dentro da categoria atual, pega a quantidade de livros
