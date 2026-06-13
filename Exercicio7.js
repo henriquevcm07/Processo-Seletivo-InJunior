@@ -4,7 +4,7 @@ let fila = [];
 continuar = true;
 while (continuar){
     cont += 1
-    alert("fila: " + fila)
+    alert("fila: " + fila.map((nome, index) => `${index + 1}: ${nome}`).join(', '));
     let op = parseInt(prompt("Qual ação deseja realizar: 1 - Novo cliente, 2 - Atender cliente, 3 - sair"))
     switch(op){
         case 1:
